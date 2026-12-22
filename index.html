@@ -380,51 +380,87 @@ const leaguePriority = {
 };
 
 const sportConfigs = {
-"CALCIO": {
-color: "var(--accent-calcio)",
-leagues: [
-{ slug: "uefa.champions", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard" },
-{ slug: "fifa.world", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard" },
-{ slug: "uefa.euro", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.euro/scoreboard" },
-{ slug: "ita.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard" },
-{ slug: "esp.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard" },
-{ slug: "eng.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard" },
-{ slug: "ger.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard" },
-{ slug: "fra.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard" },
-{ slug: "uefa.europa", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard" },
-{ slug: "uefa.conference", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.conference/scoreboard" },
-{ slug: "uefa.nations", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard" },
-{ slug: "ned.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard" },
-{ slug: "por.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard" },
-{ slug: "bra.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard" },
-{ slug: "arg.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard" },
-{ slug: "usa.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard" },
-{ slug: "ksa.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard" }
-]
-},
-"BASKET": {
-color: "var(--accent-basket)",
-leagues: [
-{ slug: "nba", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard" },
-{ slug: "nba", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams" },
-{ slug: "wnba", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/scoreboard" }
-]
-},
-"TENNIS": {
-color: "var(--accent-tennis)",
-leagues: [
-{ slug: "atp", url: "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard" },
-{ slug: "wta", url: "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard" },
-{ slug: "tennis", url: "https://www.espn.com/tennis/scoreboard" }
-]
-},
-"VOLLEY": {
-color: "var(--accent-volley)",
-leagues: [
-{ slug: "womens.nations.league", url: "https://site.api.espn.com/apis/site/v2/sports/volleyball/womens.nations.league/scoreboard" },
-{ slug: "womens.world.championship", url: "https://site.api.espn.com/apis/site/v2/sports/volleyball/womens.world.championship/scoreboard" }
-]
-}
+  "CALCIO": {
+    color: "var(--accent-calcio)",
+    leagues: [
+      // --- Internazionali & Club (Mondo / Europa) ---
+      { slug: "uefa.champions", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard" },
+      { slug: "uefa.europa", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard" },
+      { slug: "uefa.conference", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.conference/scoreboard" },
+      { slug: "uefa.super_cup", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.super_cup/scoreboard" },
+      { slug: "fifa.world", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard" },
+      { slug: "fifa.cwc", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard" },
+      { slug: "uefa.euro", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.euro/scoreboard" },
+      { slug: "uefa.nations", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard" },
+      { slug: "uefa.worldq", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.worldq/scoreboard" },
+      { slug: "conmebol.america", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.america/scoreboard" },
+      { slug: "conmebol.libertadores", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard" },
+      { slug: "conmebol.sudamericana", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard" },
+
+      // --- Italia ---
+      { slug: "ita.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard" },
+      { slug: "ita.2", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard" },
+      { slug: "ita.coppa_italia", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard" },
+      { slug: "ita.super_cup", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.super_cup/scoreboard" },
+
+      // --- Inghilterra ---
+      { slug: "eng.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard" },
+      { slug: "eng.2", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard" },
+      { slug: "eng.fa", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard" },
+      { slug: "eng.league_cup", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard" },
+      { slug: "eng.charity", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.charity/scoreboard" },
+
+      // --- Spagna ---
+      { slug: "esp.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard" },
+      { slug: "esp.2", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard" },
+      { slug: "esp.copa_del_rey", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard" },
+      { slug: "esp.super_cup", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.super_cup/scoreboard" },
+
+      // --- Germania ---
+      { slug: "ger.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard" },
+      { slug: "ger.dfb_pokal", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard" },
+      { slug: "ger.super_cup", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.super_cup/scoreboard" },
+
+      // --- Francia ---
+      { slug: "fra.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard" },
+      { slug: "fra.coupe_de_france", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard" },
+
+      // --- Altri Campionati ---
+      { slug: "ned.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard" },
+      { slug: "por.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard" },
+      { slug: "tur.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard" },
+      { slug: "bel.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard" },
+      { slug: "sco.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard" },
+      { slug: "bra.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard" },
+      { slug: "arg.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard" },
+      { slug: "usa.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard" },
+      { slug: "ksa.1", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard" }
+    ]
+  },
+  "BASKET": {
+    color: "var(--accent-basket)",
+    teamsUrl: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams",
+    leagues: [
+      { slug: "nba", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard" },
+      { slug: "wnba", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/scoreboard" },
+      { slug: "mens-college-basketball", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard" },
+      { slug: "womens-college-basketball", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard" }
+    ]
+  },
+  "TENNIS": {
+    color: "var(--accent-tennis)",
+    leagues: [
+      { slug: "atp", url: "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard" },
+      { slug: "wta", url: "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard" }
+    ]
+  },
+  "VOLLEY": {
+    color: "var(--accent-volley)",
+    leagues: [
+      { slug: "womens.nations.league", url: "https://site.api.espn.com/apis/site/v2/sports/volleyball/womens.nations.league/scoreboard" },
+      { slug: "womens.world.championship", url: "https://site.api.espn.com/apis/site/v2/sports/volleyball/womens.world.championship/scoreboard" }
+    ]
+  }
 };
 
 const sportsList = ["CALCIO","BASKET","TENNIS","VOLLEY"];
